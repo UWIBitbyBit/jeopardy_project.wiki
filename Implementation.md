@@ -35,5 +35,6 @@ You can run the project by compiling and executing the `Main` class. Sample ques
 ```bash
 mvn clean install
 mvn exec:java -Dexec.mainClass="com.bitbybit.Main"
+```
 
 The application will then prompt you to select a question file and the number of players. From there, the game will begin, enjoy!
