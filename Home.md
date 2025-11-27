@@ -1,4 +1,6 @@
-# Welcome to the Bit by Bit's Jeopardy project wiki!
+# Welcome 
+
+## Bit by Bit's Jeopardy Project Wiki!
 
 This is a Java-based Jeopardy game application designed to simulate the classic quiz show experience. Players can compete by answering questions from various categories and difficulty levels, loaded from different file formats. The application features a state-driven game flow, allowing for flexible game management and extensibility.
 
